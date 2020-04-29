@@ -10,4 +10,4 @@
 * Bukkit (Release only): https://dev.bukkit.org/projects/server-control-reloaded
 ## How to install
 Drag and drop the necessary jar files into your servers _/plutins_directory. Then, restart your server.
-**If you have a Plugman on your server, please do not use it on ServerControl and TheAPI. It could cause a server crash! If you really want to use Plugman, first reload TheAPI and then ServerControl**
+**If you have a Plugman on your server, please do not use it on ServerControl and TheAPI. It could cause a server crash! If you want to use Plugman, first unload all plugins using TheAPI then reload TheAPI and then load all plugins using TheAPI**
