@@ -2,7 +2,7 @@ Welcome to our official wiki for ServerControlReloaded! Please note that this wi
 
 ## Overview
 * What is ServerControlReloaded?
-* How to instal ServerControlReloaded
+* [How to instal ServerControlReloaded](https://github.com/TheDevTec/ServerControlReloaded/wiki/How-to-instal-ServerControlReloaded)
 * Permissions & Economy
 * How to setup TabList & Scoreboard
 * How to setup TabFormat & ChatFormat
