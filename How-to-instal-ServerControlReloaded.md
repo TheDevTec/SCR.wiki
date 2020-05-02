@@ -6,7 +6,8 @@
 * If you want on your server Economy you need to download [Vault](https://www.spigotmc.org/resources/vault.34315/)
 * [PlaceholderAPI ](https://www.spigotmc.org/resources/placeholderapi.6245/)
 ## Download ServerControlReloaded
-* Spigot (Dev builds): https://www.spigotmc.org/resources/server-control-reloaded.71147/
+* Discord (Latest dev builds) https://discord.gg/wcnRWrC
+* Spigot (Builds): https://www.spigotmc.org/resources/server-control-reloaded.71147/
 * Bukkit (Release only): https://dev.bukkit.org/projects/server-control-reloaded
 ## How to install
 Drag and drop the necessary jar files into your servers _/plutins_directory. Then, restart your server.
