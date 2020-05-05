@@ -3,7 +3,7 @@
 ### Can I use another plugin for Economy?
 Yes, you can! Our plugin will automatically detect other plugins with Economy and ServerControl's Economy will be automatically disabled. If automatic detection isn't working you can manually disable our Economy in _config.yml_
 ## MultiEconomy
-MultiEconomy is something like perWorldEconomy. In _config.yml_ you can create Economy groups For each Economy group, you can add world where the Economy group will be applied. 
+MultiEconomy is something like perWorldEconomy. In _config.yml_ you can create Economy groups. For each Economy group, you can add world where the Economy group will be applied. 
 
 **Example**:
  you can create an independent economy for Survival and SkyBlock
