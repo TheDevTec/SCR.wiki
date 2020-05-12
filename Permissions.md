@@ -23,4 +23,31 @@
 | servercontrol.unwarn| Allows you to use ```/unwarn <player>``` |
 | servercontrol.immune| Allows you to use ```/immune``` |
 
+### Economy
+| Permission | Description |
+| --- | --- |
+| servercontrol.balance| Allows you to use ```/balance``` |
+| servercontrol.balance.other| Allows you to use ```/balance <player>``` |
+| servercontrol.balancetop| Allows you to use ```/baltop``` |
+| servercontrol.economy.give| Allows you to use ```/eco give <player> <amount_of_money>``` |
+| servercontrol.economy.take| Allows you to use ```/eco take <player> <amount_of_money>``` |
+| servercontrol.economy.reset| Allows you to use ```/eco reset <player> ``` |
+| servercontrol.economy.set| Allows you to use ```/eco set<player> <amount_of_money>``` |
+| servercontrol.pay| Allows you to use ```/pay <player> <amount_of_money>``` |
+| servercontrol.multieconomy| Allows you all commands for MultiEconomy ```/multieco``` |
+
+### Teleportation
+| Permission | Description |
+| --- | --- |
+| servercontrol.tp| Allows you to use ```/tp <player>``` |
+| servercontrol.tp.blocked| Allows you to Teleport on player to the player who has blocked teleportation |
+| servercontrol.tp.location| Allows you to use ```/tp <Player\X Y Z>``` |
+| servercontrol.tpa| Allows you to use ```/tpa <player>``` |
+| servercontrol.tpahere| Allows you to use ```/tpahere <player>``` |
+| servercontrol.tpblock| Allows you to block teleportation ```/tpablock ``` |
+| servercontrol.tpall| Allows you to use ```/tpall``` |
+| servercontrol.tpaall| Allows you to use ```/tpaall``` |
+| servercontrol.tphere| Allows you to use```/tphere <player>``` |
+| servercontrol.tphere.blocked| Allows you to teleport the player who has blocked teleportation on your location |
+
 _working on it_
