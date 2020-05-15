@@ -50,4 +50,20 @@
 | servercontrol.tphere| Allows you to use```/tphere <player>``` |
 | servercontrol.tphere.blocked| Allows you to teleport the player who has blocked teleportation on your location |
 
+### Other Types Of Teleportation
+| Permission | Description |
+| --- | --- |
+| servercontrol.home| Allows you to use ```/home``` and ```/homes``` |
+| servercontrol.sethome| Allows you to use ```/sethome``` and ```/sethome <name>``` |
+| servercontrol.delhome| Allows you to use ```/delhome``` and ```/delhom <name>``` |
+| servercontrol.home.other| Allows you to use ```/homes <player>```|
+| servercontrol.homeother| Allows you to use ```/homeother <player> <home>``` This command will teleport you to player's home|
+| servercontrol.warp| Allows you to use ```/warp <name>``` and ```/warps```|
+| servercontrol.setwarp| Allows you to use ```/setwarp <name>```. If you execute command ```/setwarp <name> yes``` you will create warp with special permission ServerControl.Warp.<warp_name> |
+| servercontrol.delwarp| Allows you to use ```/delwarp <name>```|
+| servercontrol.warp.<warp_name>| Allows you to teleport on warp with special permission|
+| servercontrol.spawn|  Allows you to use ```/spawn```|
+| servercontrol.setspawn|  Allows you to use ```/setspawn```|
+| servercontrol.spawn.other|  Allows you to use ```/spawn <player>```|
+
 _working on it_
