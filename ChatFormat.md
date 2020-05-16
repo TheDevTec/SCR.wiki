@@ -1,6 +1,6 @@
 As every Minecraft server must have a nicely set up chat, only on the chat will the player find out how the server is set up. Therefore, today I will show you how to set up a perfect chat with the help of ServerControlRealoaded!
 
-First, you need to have plugins on the server: Some plugin for permissions, like (LuckPerms, PermissionsEx, UltraPermissions, etc..), ServerControlReloaded and TheAPI.
+First, you need to have plugins on the server: Some plugin for permissions, like ([PermissionsEx ](https://dev.bukkit.org/projects/permissionsex), [LuckPerms](https://luckperms.net/), [UltraPermissions](https://www.spigotmc.org/resources/ultra-permissions.42678/?__cf_chl_jschl_tk__=aeec27f4d50178252906b33a3bad69708f465f42-1589637012-0-AZJt0YPiLM5ey5hyyXnowfWfTWxvSxdmQa_03LhlJO7zlX0DW2p6KuOYswaKRA-0j_eYXVpSIEnam4DB_Kgm3rFqXgCJG-7mCj_U3-tAn2aRmjLmhwxafJd7MNIYUCe8STbAr79cJw4OtNX4MD0VDCvZCdFUfeg0ZclqAw6LqaHgZqT90dvSkCFuLnRgIYNWzFZEQZXFc-4Ri2Acg6rnIpXmLb_cSIh6Fc74LW22EDgV8aMVv07LLxq6CV1ANnvizfwBpzi_mJH786lMtGO2GJ1mPdrVP4iFnJJjCRT83wtmdsNWRbVPwNuxE27KIH15gg), etc..), ServerControlReloaded and TheAPI.
 
 This tutorial will be done in the manner of the LuckPerms plugin ...
 
