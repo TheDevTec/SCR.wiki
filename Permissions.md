@@ -103,8 +103,12 @@
 | Permission | Description |
 | --- | --- |
 | servercontrol.feed| Allows you to use ```/feed```|
-| servercontrol.feed| Allows you to use ```/feed```|
-| servercontrol.feed| Allows you to use ```/feed```|
-| servercontrol.feed| Allows you to use ```/feed```|
+| servercontrol.feed.other| Allows you to use ```/feed <player>```|
+| servercontrol.god| Allows you to use ```/god```|
+| servercontrol.god.other| Allows you to use ```/god <player>```|
+| servercontrol.heal| Allows you to use ```/heal```|
+| servercontrol.heal.other| Allows you to use ```/heal <player>```|
+| servercontrol.kill| Allows you to use ```/kill <player>```|
+| servercontrol.killall| Allows you to use ```/killall```|
 
 _working on it_
