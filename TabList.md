@@ -1,10 +1,10 @@
 **TabList**
 TabList supports colors (&<color>) and placeholders from PlaceholderAPI
 
-> How can I disable TabList ?
+> How can I disable TabList
 TabList can be fully disabled in file "TabList.yml" by set "Tab-Enabled" to "false".
 
-> Per World TabList:
+> Per World TabList
 Per World TabList see players in specified world, ignoring global TabList.
 
 ```java
@@ -19,7 +19,7 @@ PerWorldTabList:
     - '&6Online: &a%online%$   &6Rank: &a%group%'
 ```
 
-> Per Player TabList:
+> Per Player TabList
 Per Player TabList see specified player, ignoring Per World and global TabList.
 
 ```java
@@ -33,7 +33,7 @@ PerPlayerTabList:
     - '&6Money: &a%money%$   &6Rank: &a%group%'
 ```
 
-> Global TabList:
+> Global TabList
 This TabList see all players.
 
 ````java
