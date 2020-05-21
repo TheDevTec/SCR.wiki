@@ -42,13 +42,16 @@
 | servercontrol.tp| Allows you to use ```/tp <player>``` |
 | servercontrol.tp.blocked| Allows you to Teleport on player to the player who has blocked teleportation |
 | servercontrol.tp.location| Allows you to use ```/tp <Player\X Y Z>``` |
-| servercontrol.tpa| Allows you to use ```/tpa <player>``` |
-| servercontrol.tpahere| Allows you to use ```/tpahere <player>``` |
+| servercontrol.tpa| Allows you to use ```/tpa <player>``` and ```/tpaccept , /tpdeny```|
+| servercontrol.tpahere| Allows you to use ```/tpahere <player>``` and ```/tpaccept , /tpdeny``` |
 | servercontrol.tpblock| Allows you to block teleportation ```/tpablock ``` |
 | servercontrol.tpall| Allows you to use ```/tpall``` |
 | servercontrol.tpaall| Allows you to use ```/tpaall``` |
 | servercontrol.tphere| Allows you to use```/tphere <player>``` |
 | servercontrol.tphere.blocked| Allows you to teleport the player who has blocked teleportation on your location |
+| servercontrol.tpaccept| Allows you to use```/tpaccept``` **For older versions of plugin!** |
+| servercontrol.tpdeny| Allows you to use```/tpdeny``` **For older versions of plugin!** |
+| servercontrol.tpcancel| Allows you to use```/tpcancel``` **For older versions of plugin!** |
 
 ### Other Types Of Teleportation
 | Permission | Description |
@@ -65,5 +68,43 @@
 | servercontrol.spawn|  Allows you to use ```/spawn```|
 | servercontrol.setspawn|  Allows you to use ```/setspawn```|
 | servercontrol.spawn.other|  Allows you to use ```/spawn <player>```|
+
+### MultiWorlds
+
+| Permission | Description |
+| --- | --- |
+| servercontrol.multiworld.create| Allows you to use ```/mw``` and create new world|
+| servercontrol.multiworld.delete| Allows you to use ```/mw``` and delete a world|
+| servercontrol.multiworld.setspawn| Allows you to use ```/mw``` and set world spawn to your location|
+| servercontrol.multiworld.load| Allows you to use ```/mw``` and load world|
+| servercontrol.multiworld.unload| Allows you to use ```/mw``` and unload world|
+| servercontrol.multiworld.set| Allows you to use ```/mw``` and edit world settings|
+| servercontrol.multiworld.tp| Allows you to use ```/mw``` and teleport to world|
+| servercontrol.multiworld.list| Allows you to use ```/mw``` and see the list of worlds|
+
+
+### Mix of permissions for administrators
+
+| Permission | Description |
+| --- | --- |
+| servercontrol.gamemode| Allows you to use ```/gamemode```|
+| servercontrol.gamemode.survival| Allows you to use ```/gamemode s```|
+| servercontrol.gamemode.creative| Allows you to use ```/gamemode c```|
+| servercontrol.gamemode.adventure| Allows you to use ```/gamemode a```|
+| servercontrol.gamemode.spectator| Allows you to use ```/gamemode sp```|
+| servercontrol.maintenance| Allows you to use ```/maintenance```|
+| servercontrol.tps| Allows you to use ```/tps```|
+| servercontrol.ram| Allows you to use ```/ram```|
+| servercontrol.vanish| Allows you to use ```/vanish```|
+| servercontrol.whois| Allows you to use ```/whois```|
+
+### Heal/Feed/God/Kill
+
+| Permission | Description |
+| --- | --- |
+| servercontrol.feed| Allows you to use ```/feed```|
+| servercontrol.feed| Allows you to use ```/feed```|
+| servercontrol.feed| Allows you to use ```/feed```|
+| servercontrol.feed| Allows you to use ```/feed```|
 
 _working on it_
