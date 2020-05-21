@@ -1,4 +1,3 @@
-**TabList**
 TabList supports colors (&<color>) and placeholders from PlaceholderAPI
 
  *How can I disable TabList*
