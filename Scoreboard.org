@@ -1,0 +1,44 @@
+Scoreboard supports colors (&<color>) and placeholders from PlaceholderAPI
+
+ *How can I disable Scoreboard*
+
+Per World Scoreboard can be fully disabled in file "Scoreobard.yml" by set "Scoreboard-Enabled" to "false".
+
+ *How can I enable Per World Scoreboard*
+
+Per World Scoreboard can be enabled in file "Scoreobard.yml" by set "PerWorld" to "true".
+
+ *Per World Scoreboard*
+
+This scoreboard see players in specified world, ignoring global scoreboard.
+
+```java
+PerWorld:
+  pvp_world:
+    Name: '&9PvP'
+    Lines:
+    - '&r&lKills: &a%kills%$'
+    - '&r&lHealth:  &a%health%'
+  skyblock:
+    Lines:
+    - '&r&lMoney: &a%money%$'
+    - '&r&lHealth:  &a%health%'
+    - '&r&lFood:  &a%food%'
+    Name: '&eSkyBlock'
+```
+
+ *Global Scoreboard*
+
+This scoreboard see all players.
+
+```java
+Name: "&cstatus"
+Lines:
+- "&7SCR 4 ever!"
+- "&cThis is second line."
+- "&dMoney: &a%money%
+```
+
+ *How can i change scoreboard update time*
+
+Scoreboard update (reflesh) time can be edited in file "Scoreboard.yml", section "RefleshTick".
