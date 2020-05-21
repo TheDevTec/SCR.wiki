@@ -1,7 +1,7 @@
 **TabList**
 TabList supports colors (&<color>) and placeholders from PlaceholderAPI
 
-> How can I disable TabList
+>> How can I disable TabList
 TabList can be fully disabled in file "TabList.yml" by set "Tab-Enabled" to "false".
 
 > Per World TabList
