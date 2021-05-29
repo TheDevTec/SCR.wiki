@@ -1,0 +1,65 @@
+### PAPI placeholders:
+* Requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) (can be used in all plugins with support PlaceholderAPI)
+
+| Placeholder | Description |
+|---|---|
+|%scr_customname%| Shows customname ( /nickname ``<nick>`` )
+|%scr_playername%| Shows player nickname (similar to %player_displayname%)
+|%scr_online%| Shows server online
+|%scr_money%| Shows amount of money
+|%scr_ping%| Shows yours ping
+|%scr_playtime%| Shows total played time
+|%scr_max_players%| Shows the number of server slots
+|%scr_world%| Shows the name of the world you are in
+|%scr_x%| Shows your "X" coordinate
+|%scr_y%| Shows your "Y" coordinate
+|%scr_z%| Shows your "Z" coordinate
+|%scr_hp%| Shows your HP
+|%scr_food%| Shows your hunger
+|%scr_xp% or %scr_exp%| Shows amount of EXP
+|%scr_level%| Shows EXP level
+|%scr_afk%| Shows afk status ( can be edited in Placeholders.yml )
+|%scr_god%| Shows god status ( can be edited in Placeholders.yml )
+|%scr_fly%| Shows fly status ( can be edited in Placeholders.yml )
+|%scr_vanish%| Shows vanish status ( can be edited in Placeholders.yml )
+|%scr_time%| Shows server time
+|%scr_date%| Shows date
+|%scr_tps%| Shows TPS
+|%scr_ram_free%| Shows free RAM
+|%scr_ram_free_percentage%| Shows free RAM in "%"
+|%scr_ram_usage%| Shows RAM usage
+|%scr_ram_usage_percentage%| Shows RAM usage in "%"
+|%scr_ram_max%| Shows maximum amount of RAM
+##
+### Internal placeholders (can't be used in other plugins)
+
+| Placeholder | Description |
+|---|---|
+|%customname%| Shows customname of player ( /nickname ``<nick>`` )
+|%playername%| Shows player nickname (similar to %player_displayname%)
+|%online%| Shows server online
+|%money%| Shows amount of money
+|%ping%| Shows yours ping
+|%playtime%| Shows total played time
+|%max_players%| Shows the number of server slots
+|%world%| Shows the name of the world you are in
+|%x%| Shows your "X" coordinate
+|%y%| Shows your "Y" coordinate
+|%z%| Shows your "Z" coordinate
+|%hp%| Shows your HP
+|%food%| Shows your hunger
+|%xp% or %exp%| Shows amount of EXP
+|%level%| Shows EXP level
+|%afk%| Shows afk status ( can be edited in Placeholders.yml )
+|%god%| Shows god status ( can be edited in Placeholders.yml )
+|%fly%| Shows fly status ( can be edited in Placeholders.yml )
+|%vanish%| Shows vanish status ( can be edited in Placeholders.yml )
+|%time%| Shows server time
+|%date%| Shows date
+|%tps%| Shows TPS
+|%ram_free%| Shows free RAM
+|%ram_free_percentage%| Shows free RAM in "%"
+|%ram_usage%| Shows RAM usage
+|%ram_usage_percentage%| Shows RAM usage in "%"
+|%ram_max%| Shows maximum amount of RAM
+* You can use PAPI version of placeholders
