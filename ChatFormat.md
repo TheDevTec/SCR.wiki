@@ -19,14 +19,14 @@ ChatFormat:
       json: false
     chat: "&f<%playername%&f&r> %message%"
     name: "%player%"
- user:
-  # Per player ChatFormat
-  <nickname>:
-    options:
-      enabled: true
-      json: false
-    chat: "%playername% &8> &e%message%"
-    name: "&cCustom&4Prefix &b%player%"
+  user:
+   # Per player ChatFormat
+   <nickname>:
+      options:
+        enabled: true
+        json: false
+      chat: "%playername% &8> &e%message%"
+      name: "&cCustom&4Prefix &b%player%"
   group:
     # Per group ChatFormat
     <group>:
