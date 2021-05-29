@@ -1,7 +1,5 @@
 **For permissions, you need to instal some permission plugin. (For ex.: [LuckPerms](https://luckperms.net/)..)**
 
-**For permissions, you need to instal some permission plugin. (For ex.: [LuckPerms](https://luckperms.net/)..)**
-
 ## Commands permissions
 *Permissions for commands are editable in `Commands.yml` file*
 | Command | Permission |
