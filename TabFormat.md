@@ -2,7 +2,7 @@
 **[ServerControlReloaded](https://www.spigotmc.org/resources/71147/) and [TheAPI](https://www.spigotmc.org/resources/✅-theapi-✅-1-7-10-latest.72679/).**
 
 ## This tutorial will be done in the manner of the LuckPerms plugin ...
-### setup via /tab - not work,because tab command isn't finished 
+### setup via /tab - not work, because tab command isn't finished 
 1. You need to create a group in your permissions plugin, ``/lp creategroup <groupname>``, example: ``/lp creategroup owner``
 2. Then in the SCR plugin, you create a tab format ``/tab create <groupname>`` , the group you are creating must match the group you created in your permissions plugin.
 3. Now you can setup prefix or suffix
