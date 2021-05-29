@@ -39,3 +39,5 @@ Text: "&e&l%animation-welcome% &6%playername%"
 * Update time can be edited in file “ActionBar.yml”, section “RefleshTick”
 3. How can i toggle ActionBar?
 * Execute command "/ActionBar"
+4. Why my ActionBar not be disable after execute "/ActionBar" ?
+* ActionBar can't be disabled if value of "Toggleable" is "false", just set value to "true" 
