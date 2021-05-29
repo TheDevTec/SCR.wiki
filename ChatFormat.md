@@ -1,14 +1,72 @@
-As every Minecraft server must have a nicely set up chat, only on the chat will the player find out how the server is set up. Therefore, today I will show you how to set up a perfect chat with the help of ServerControlRealoaded!
+_As every Minecraft server must have a nicely set up chat, only on the chat will the player find out how the server is set up. Therefore, today I will show you how to set up a perfect chat with the help of ServerControlRealoaded!_
 
-First, you need to have plugins on the server: Some plugin for permissions, like ([PermissionsEx ](https://dev.bukkit.org/projects/permissionsex), [LuckPerms](https://luckperms.net/), [UltraPermissions](https://www.spigotmc.org/resources/ultra-permissions.42678/?__cf_chl_jschl_tk__=aeec27f4d50178252906b33a3bad69708f465f42-1589637012-0-AZJt0YPiLM5ey5hyyXnowfWfTWxvSxdmQa_03LhlJO7zlX0DW2p6KuOYswaKRA-0j_eYXVpSIEnam4DB_Kgm3rFqXgCJG-7mCj_U3-tAn2aRmjLmhwxafJd7MNIYUCe8STbAr79cJw4OtNX4MD0VDCvZCdFUfeg0ZclqAw6LqaHgZqT90dvSkCFuLnRgIYNWzFZEQZXFc-4Ri2Acg6rnIpXmLb_cSIh6Fc74LW22EDgV8aMVv07LLxq6CV1ANnvizfwBpzi_mJH786lMtGO2GJ1mPdrVP4iFnJJjCRT83wtmdsNWRbVPwNuxE27KIH15gg), etc..), [ServerControlReloaded and TheAPI](https://github.com/TheDevTec/ServerControlReloaded/wiki/How-to-instal-ServerControlReloaded).
+**First, you need to have plugins on the server: Some plugin for permissions, like ([PermissionsEx](https://dev.bukkit.org/projects/permissionsex) , [LuckPerms](https://luckperms.net/), [UltraPermissions](https://www.spigotmc.org/resources/ultra-permissions.42678/), etc..),** 
+**[ServerControlReloaded](https://www.spigotmc.org/resources/71147/) and [TheAPI](https://www.spigotmc.org/resources/✅-theapi-✅-1-7-10-latest.72679/).**
 
-This tutorial will be done in the manner of the [LuckPerms](https://luckperms.net/) plugin ...
-
-1. You need to **create a group** in your permissions plugin, ```/lp creategroup <groupname>```, _example: /lp creategroup owner_
-2. Then in the SCR plugin, you **create a chat format** ```/chatformat create <groupname> ```, the group you creating in chat format must match the group you created in your permissions plugin
-3. As you create a chat format for your group, you can choose what to do next, either **NAME** or **CHAT**
-4. We‘ll show you how to set up **NAME** chat format, ```/chatformat set <groupname> name <prefix>``` , _for example: /chatformat set owner name [Owner] %player%_
-5. Then all you have to do is create a chat format on **CHAT**, you can create it like this: ```/chatformat set <groupname> chat <format>```, _for example: /chatformat set owner %player% >> %message%_
-6. Your chat is set up, so you just want to set it up for each group on your server. Good luck!
-
-_All available commands: ```/chatformat```_
+**ChatFormat supports:**
+1. **Colors** `("&<color>", "#HexColor", Rainbow color > "&u", Gradient -> "!#HexColor1TexT!#HexColor2")`
+* 1.1  `"#HexColor"` and `Gradient -> "!#HexColor1TexT!#HexColor2"` only for 1.16+
+2. **And placeholders from [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)**
+## 
+1. **Open** `config.yml`
+2. **Edit ChatFormat**
+```
+ChatFormat:
+  # Global Chat Format
+  global:
+    options:
+      enabled: true
+      json: false
+    chat: "&f<%playername%&f&r> %message%"
+    name: "%player%"
+ user:
+  # Per player ChatFormat
+  <nickname>:
+    options:
+      enabled: true
+      json: false
+    chat: "%playername% &8> &e%message%"
+    name: "&cCustom&4Prefix &b%player%"
+  group:
+    # Per group ChatFormat
+    <group>:
+      options:
+        enabled: true
+        json: false
+      chat: "%playername% &8> &5%message%"
+      name: "&dHelper &9%player%"
+ world:
+  # Per world chatformat (global)
+  <world>:
+    options:
+      enabled: true
+      json: false
+    global:
+      chat: "%playername% &8> &d%message%"
+      name: "&0[&b%world%&0] &3%player%"
+    user:
+      # Per world --> Per player chat format
+      <nickname>:
+        options:
+          enabled: true
+          json: false
+        chat: "%playername% &8> &e%message%"
+        name: "&cCustom&4Prefix &b%player%" 
+    group:
+      # Per world --> per group chatformat
+      <group>:
+        options:
+          enabled: true
+          json: false
+        chat: "%playername% &8> &3%message%"
+        name: "&cAdmin &6%player%"
+```
+### Example with json formatting
+```
+  global:
+    options:
+      enabled: true
+      json: true
+    chat: "[{"text":"%playername%", "hoverEvent":{"action":"show_text","value":"&cMoney: &e%money%\n&cHP: &e%health%"}},{"text":"&r &8&l»&r &e%message%","hoverEvent":{"action":"show_text","value":"&cSent: &e%time%"}}]"
+    name: "%player%"
+```
