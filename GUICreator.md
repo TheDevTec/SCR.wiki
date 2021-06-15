@@ -4,56 +4,178 @@
 2. ***Placeholders from [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)***
 * 2.1 only for ``item name``, ``lore``, ``headUrl`` and ``material``
 ### You can create a GUI in GUIcreator.yml
-## Structure of GUI
+## Command structutre
 ```
 Commands:
   <name>:
     gui: <open_gui>
     aliases: [list of aliases for command]
     permission: <permission for command - blank for no permission>
-
+```
+## Structure of GUI
+* ***[Old structure of GUI](https://github.com/TheDevTec/ServerControlReloaded/wiki/GUICreator/5a1b8a022a83ad3fd0e9c613b636d71847dadfcb)***
+```
 GUI:
   <gui_name>:
     title: <title of GUI>
     size: <size of GUI - 9,18,27,36,45,54>
+    layout:
+    - "<item_ids>" # size 9
     update: <amount of ticks> # for update placeholders (and raindow color)
     perplayer: <true\false> # shows per player stats
     items:
-      <slot/s>:
-        name: <display name of item>
-        type: <material type of item>
-        data: <material data of item>
+      <item_id>:
+        name: <display name of item> 
+        type: <material type of item> # with item data (example "STONE:2")
         customModel: <model of item - 0 for none>
         headURL: <url of head> * type must be SKULL_ITEM or PLAYER_HEAD on 1.13+
         takeMoney: <true/false>
         cost: <cost of item - vault economy> * require "takeMoney" field
         lore: [lore of item]
         permission: "my.very.cool.perm"
-        # <any/left/right/sleft/sright/middle> <cmd/msg/close/open> [cmd - player/console]<value>
+        # <any/left/right/shift_left/shift_right/middle> <cmd/msg/close/open> [cmd - player/console]<value>
+        # <any/left/right/shift_left/shift_right/middle> <wait> [long time]
         action: [list of actions on click on item]
         noPermission: [list of actions on click on item]
         noMoney: [list of actions on click on item if you doesn't have enought money]
 ```
-## Example GUI
+* <item_ids> - alphanumeric 
+### Example GUI
 ```
-Commands:
-  vip:
-    gui: "vipGui"
-    aliases:
-    - "vips"
-    permission: ""
 GUI:
-  vipGui:
-    title: "&5&lVIP Menu"
+  test:
+    title: "&eSome title here"
     size: 54
-    cost: 0.0
+    layout:
+    - "XXXXXXXXX"
+    - "X       X"
+    - "X I   D X"
+    - "X       X"
+    - "X       X"
+    - "XXXXOXXXX"
     items:
-      0,1,2,3,4,5,6,7,8,53,52,51,50,48,47,46,45:
-         name: "&7"
-         type: "black_stained_glass_pane"
-      49:
-        name: "&cClose"
-        type: "red_stained_glass_pane"
+      X:
+        name: "&c"
+        type: "BLACK_STAINED_GLASS_PANE"
+      
+      I:
+        name: "&6Aha? What do you think?"
+        type: "YELLOW_STAINED_GLASS_PANE"
+        permission: "my.gui.item.perm"
+        noPermission:
+        - "any msg &cYou don't have perms, noob."
         action:
-         - "any close"
+        - "any msg &aStraiker is king"
+        - "any wait 20"
+        - "any msg &6Bye"
+      
+      D:
+        name: "&eTry me"
+        type: "RED_STAINED_GLASS_PANE"
+        permission: "my.gui.item.perm2"
+        noPermission:
+        - "any msg &cYou don't have perms, noob."
+        action:
+        - "any msg &aPerms perms perms!!"
+      
+      O:
+        name: "&cClose"
+        type: "RED_STAINED_GLASS_PANE"
+        action: "any close"
+```
+## Structure of Animated GUI
+```
+GUI:
+  <gui_name>:
+    size: <size of GUI - 9,18,27,36,45,54>
+    animations:
+      0: #0
+        title: "<text>"
+        layout:
+        - "<item_ids>"
+      <numbers>:
+        title: "<text>"
+        layout:
+        - "<item_ids>"
+    update: <amount of ticks> # for update placeholders (and raindow color)
+    perplayer: <true\false> # shows per player stats
+    animation: 20
+    items:
+      <item_id>:
+        name: <display name of item>
+        type: <material type of item> # with item data (example "STONE:2")
+        customModel: <model of item - 0 for none>
+        headURL: <url of head> * type must be SKULL_ITEM or PLAYER_HEAD on 1.13+
+        takeMoney: <true/false>
+        cost: <cost of item - vault economy> * require "takeMoney" field
+        lore: [lore of item]
+        permission: "my.very.cool.perm"
+        # <any/left/right/shift_left/shift_right/middle> <cmd/msg/close/open> [cmd - player/console]<value>
+        # <any/left/right/shift_left/shift_right/middle> <wait> [long time]
+        action: [list of actions on click on item]
+        noPermission: [list of actions on click on item]
+        noMoney: [list of actions on click on item if you doesn't have enought money]
+```
+### Example of animated GUI
+```
+  animated:
+    size: 54
+    animations:
+      0:
+        title: "&cOMG"
+        layout:
+        - "XXXXXXXXX"
+        - "X       X"
+        - "X     D X"
+        - "X       X"
+        - "X       X"
+        - "XXXXOXXXX"
+      1:
+        title: "&4CHANGING TITLE"
+        layout:
+        - "XXXXXXXXX"
+        - "X       X"
+        - "X I     X"
+        - "X       X"
+        - "X       X"
+        - "XXXXOXXXX"
+      2:
+        title: "&6&lHOW???"
+        layout:
+        - "XXXXXXXXX"
+        - "X       X"
+        - "X I   I X"
+        - "X   D   X"
+        - "X       X"
+        - "XXXXOXXXX"
+    animation: 20
+    items:
+      X:
+        name: "&c"
+        type: "BLACK_STAINED_GLASS_PANE"
+      
+      I:
+        name: "&6Aha? What do you think?"
+        type: "YELLOW_STAINED_GLASS_PANE"
+        permission: "my.gui.item.perm"
+        noPermission:
+        - "any msg &cYou don't have perms, noob."
+        action:
+        - "any msg &aStraiker is king"
+        - "any wait 20"
+        - "any msg &6Bye"
+      
+      D:
+        name: "&eTry me"
+        type: "RED_STAINED_GLASS_PANE"
+        permission: "my.gui.item.perm2"
+        noPermission:
+        - "any msg &cYou don't have perms, noob."
+        action:
+        - "any msg &aPerms perms perms!!"
+      
+      O:
+        name: "&cClose"
+        type: "RED_STAINED_GLASS_PANE"
+        action: "any close"
 ```
