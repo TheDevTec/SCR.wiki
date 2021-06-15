@@ -118,6 +118,7 @@ GUI:
 ```
 ### Example of animated GUI
 ```
+GUI:
   animated:
     size: 54
     animations:
@@ -178,4 +179,15 @@ GUI:
         name: "&cClose"
         type: "RED_STAINED_GLASS_PANE"
         action: "any close"
+```
+### Other
+```
+Commands:
+ ...# Command structure
+
+GUI:
+ ...# GUI structure
+
+# Cooldown message example
+Cooldowns: "&b▪&8| &bGUI &8› &7Please wait &e%time%s &7before using this command" (
 ```
