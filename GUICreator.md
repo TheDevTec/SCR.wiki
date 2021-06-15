@@ -99,7 +99,7 @@ GUI:
         - "<item_ids>"
     update: <amount of ticks> # for update placeholders (and raindow color)
     perplayer: <true\false> # shows per player stats
-    animation: [time long] # to switch to next animation (in ticks)
+    animation: <amount of ticks> # to switch to next animation 
     items:
       <item_id>:
         name: <display name of item>
