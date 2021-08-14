@@ -11,7 +11,7 @@
 |`%scr_playtime_<player>_<world>%`| Shows playtime of player in selected world
 |`%scr_playtime_<player_<world>_<GAMEMODE>%`| Shows playtime of player in selected world and gamemode 
 |`%scr_playtime_<player>_<GAMEMODE>%`| Shows playtime of player in selected gamemode 
-|`%scr_playtime_top_<position>%`| Shows player with bigger playtime and play time 
+|`%scr_playtime_top_<position>%`| Shows player with bigger playtime and playtime of player
 |%scr_money%| Shows amount of money
 |%scr_ping%| Shows yours ping
 |%scr_playtime%| Shows total played time
@@ -74,5 +74,5 @@
 |`%playtime_<player>_<world>%`| shows playtime of player in selected world
 |`%playtime_<player_<world>_<GAMEMODE>%`| Shows playtime of player in selected world and gamemode 
 |`%playtime_<player>_<GAMEMODE>%`| Shows playtime of player in selected gamemode 
-|`%playtime_top_<position>%`| Shows player with bigger playtime and play time
+|`%playtime_top_<position>%`| Shows player with bigger playtime and playtime of player
 * You can use PAPI version of placeholders
