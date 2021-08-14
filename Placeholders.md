@@ -10,7 +10,7 @@
 |%scr_playtime%| shows your playtime
 |`%scr_playtime_<player>%`| shows playtime of player
 |`%scr_playtime_<player>_<world>%`| shows playtime of player in selected world
-|`%scr_playtime_<player_<world>_<GAMEMODE>%|` shows playtime of player in selected world and gamemode 
+|`%scr_playtime_<player_<world>_<GAMEMODE>%`| shows playtime of player in selected world and gamemode 
 |`%scr_playtime_<player>_<GAMEMODE>%`| playtime of player in selected gamemode 
 |`%scr_playtime_top_<position>%`| shows player with bigger playtime and play time 
 |%scr_money%| Shows amount of money
