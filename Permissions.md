@@ -86,7 +86,7 @@
 |Night|``scr.command.night``
 |PlayerDay|``scr.command.playerday`` ``scr.command.playerday.other``
 |PlayerNight|``scr.command.Playernight`` ``scr.command.Playernight.other``
-|playtime| `SCR.Command.PlayTime.Top`
+|playtime| `SCR.Command.PlayTime`
 |playtime top (`<page>`)|``SCR.Command.PlayTime.Top``
 |playtime `<player>`|`SCR.Command.PlayTime.Other`
 |playtime `<GAMEMODE>`|`SCR.Command.PlayTime.Gamemode`
