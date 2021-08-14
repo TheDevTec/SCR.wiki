@@ -86,6 +86,12 @@
 |Night|``scr.command.night``
 |PlayerDay|``scr.command.playerday`` ``scr.command.playerday.other``
 |PlayerNight|``scr.command.Playernight`` ``scr.command.Playernight.other``
+|playtime| `SCR.Command.PlayTime.Top`
+|playtime top (`<page>`)|``SCR.Command.PlayTime.Top``
+|playtime `<player>`|`SCR.Command.PlayTime.Other`
+|playtime `<GAMEMODE>`|`SCR.Command.PlayTime.Gamemode`
+|playtime `<world>`|`SCR.Command.PlayTime.World`
+|playtime `<GAMEMODE> <world>`|`scr.command.playtime.worldgamemode`
 |Back|``scr.command.back``
 |DelHome|``scr.command.delhome``
 |DelWarp|``scr.command.delwarp``
