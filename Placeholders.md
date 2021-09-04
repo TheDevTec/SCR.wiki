@@ -7,12 +7,14 @@
 |%scr_playername%| Shows player nickname (similar to %player_displayname%)
 |%scr_online%| Shows server online
 |%scr_playtime%| Shows your playtime
+|%scr_raw_playtime%| Shows your playtime (only in seconds)
 |`%scr_playtime_<player>%`| Shows playtime of player
 |`%scr_playtime_<player>_<world>%`| Shows playtime of player in selected world
 |`%scr_playtime_<player_<world>_<GAMEMODE>%`| Shows playtime of player in selected world and gamemode 
 |`%scr_playtime_<player>_<GAMEMODE>%`| Shows playtime of player in selected gamemode 
 |`%scr_playtime_top_<position>%`| Shows player with bigger playtime and playtime of player
-|%scr_money%| Shows amount of money
+|%scr_money%| Shows balance of money
+|%scr_formatted_money| Shows formatted balance of money
 |%scr_balancetop_`<position>`_name%| Shows player name with selected position in baltip
 |%scr_balancetop_`<position>`_money%| Shows balance of player name with selected position in baltop
 |%scr_balancetop_`<position>`_formattedmoney%| Shows formatted balance of player name with selected position in baltop
@@ -75,7 +77,7 @@
 |%ram_max%| Shows maximum amount of RAM
 |Playtime Placeholders|
 |%playtime%| shows your playtime
-|%raw_playtime%| shows your playtime
+|%raw_playtime%| shows your playtime (only in seconds)
 |`%playtime_<player>%`| Shows playtime of player
 |`%playtime_<player>_<world>%`| shows playtime of player in selected world
 |`%playtime_<player_<world>_<GAMEMODE>%`| Shows playtime of player in selected world and gamemode 
