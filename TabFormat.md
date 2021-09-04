@@ -20,7 +20,7 @@ Groups:
     TabList:
       Prefix: "&7&lDefault"
       Suffix: "%afk%"
-      Format: "%tab_prefix%%customname%%tab_suffix%"
+    Format: "%tab_prefix%%customname%%tab_suffix%"
   vip:
     NameTag:
       Prefix: "&6&lVIP"
@@ -28,5 +28,5 @@ Groups:
     TabList:
       Prefix: "&6&lVIP"
       Suffix: "%afk%"
-      Format: "%tab_prefix%%customname%%tab_suffix%"
+    Format: "%tab_prefix%%customname%%tab_suffix%"
 ```
