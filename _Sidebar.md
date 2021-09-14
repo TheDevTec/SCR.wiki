@@ -6,5 +6,5 @@
 * How to setup [TabList](https://github.com/TheDevTec/ServerControlReloaded/wiki/TabList) & [Scoreboard](https://github.com/TheDevTec/ServerControlReloaded/wiki/Scoreboard)
 * How to setup [TabFormat](https://github.com/TheDevTec/ServerControlReloaded/wiki/TabFormat) & [ChatFormat](https://github.com/TheDevTec/ServerControlReloaded/wiki/ChatFormat)
 * How to setup [ActionBar](https://github.com/TheDevTec/ServerControlReloaded/wiki/ActionBar) & [BossBar](https://github.com/TheDevTec/ServerControlReloaded/wiki/BossBar)
-* How to use [GUICreator](https://github.com/TheDevTec/ServerControlReloaded/wiki/GUICreator)?
+* How to use [GUICreator](https://github.com/TheDevTec/ServerControlReloaded/wiki/GUICreator) or [CustomCommands](https://github.com/TheDevTec/ServerControlReloaded/wiki/CustomCommands)?
 * [Placeholders](https://github.com/TheDevTec/ServerControlReloaded/wiki/Placeholders) 
