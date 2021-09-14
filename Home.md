@@ -2,7 +2,7 @@ Welcome to our official wiki for ServerControlReloaded! Please note that this wi
 
 ## Overview
 * **What is [ServerControlReloaded](https://www.spigotmc.org/resources/⚡-server-control-reloaded-⚡-1-7-10-latest.71147/)?**
-* **[How to instal ServerControlReloaded](https://github.com/TheDevTec/ServerControlReloaded/wiki/How-to-instal-ServerControlReloaded)**
+* **How to instal [ServerControlReloaded](https://github.com/TheDevTec/ServerControlReloaded/wiki/How-to-instal-ServerControlReloaded)**
 * How to setup
 * * [TabList](https://github.com/TheDevTec/ServerControlReloaded/wiki/TabList) 
 * * [Scoreboard](https://github.com/TheDevTec/ServerControlReloaded/wiki/Scoreboard)
