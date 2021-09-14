@@ -8,9 +8,11 @@
 * * [ChatFormat](https://github.com/TheDevTec/ServerControlReloaded/wiki/ChatFormat)
 * * [ActionBar](https://github.com/TheDevTec/ServerControlReloaded/wiki/ActionBar)
 * * [BossBar](https://github.com/TheDevTec/ServerControlReloaded/wiki/BossBar)
+
 * How to use
 * * [GUICreator](https://github.com/TheDevTec/ServerControlReloaded/wiki/GUICreator)
 * * [CustomCommands](https://github.com/TheDevTec/ServerControlReloaded/wiki/CustomCommands)
+
 * Another
 * * [Placeholders](https://github.com/TheDevTec/ServerControlReloaded/wiki/Placeholders)
 * * [Permissions ](https://github.com/TheDevTec/ServerControlReloaded/wiki/Permissions)
