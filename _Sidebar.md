@@ -10,7 +10,6 @@
 * * [ActionBar](https://github.com/TheDevTec/ServerControlReloaded/wiki/ActionBar)
 * * [BossBar](https://github.com/TheDevTec/ServerControlReloaded/wiki/BossBar)
 #
-
 * **How to use**
 * * [GUICreator](https://github.com/TheDevTec/ServerControlReloaded/wiki/GUICreator)
 * * [CustomCommands](https://github.com/TheDevTec/ServerControlReloaded/wiki/CustomCommands)
