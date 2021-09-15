@@ -5,7 +5,7 @@
 
 ## How can I disable TabList?
 * _TabList can be fully disabled in file “TabList.yml” by set “Enabled” to “false”._
-```
+```yml
 Options:
   # Enable tablist
   Enabled: true
@@ -14,7 +14,7 @@ Options:
 ## Per World TabList
 
 **Per World TabList see players in specified world, ignoring global TabList.**
-```
+```yml
 PerWorldTabList:
   world:
     Header:
@@ -28,7 +28,7 @@ PerWorldTabList:
 ## Per Player TabList
 
 **Per Player TabList see specified player, ignoring Per World and global TabList.**
-```
+```yml
 PerPlayerTabList:
   Straikerina:
     Header:
@@ -41,7 +41,7 @@ PerPlayerTabList:
 ## Global TabList
 
 **This TabList see all players.**
-```
+```yml
 Header:
 - '&bWelcome back &a%playername%&b!'
 - '&bTPS: &a%tps%   &bFree Ram: &a%ram_free_percentage%'
@@ -64,7 +64,7 @@ Footer:
 3. How can I disable modifing of Nametag
 
 * You can disable this feature in file “TabList.yml” by set “NameTags” to “false”
-```
+```yml
   Modify:
     # Modify header in tablist
     Header: true 
@@ -84,7 +84,7 @@ Footer:
 2. How can i change Nametag update time?
 
 * Nametag update (reflesh) time can be edited in file “TabList.yml”, section “NameTag”.
-```
+```yml
   RefleshTick:
     # Time to update tablist header, footer & playername
     # 20 ticks = 1s
@@ -93,12 +93,12 @@ Footer:
     # Time to update text above player
     # 20 ticks = 1s
     NameTag: '20'
-```
+```yml
 ### Tablist sorting
 1. How can I disable sorting of TabList
 
 * You can disable this feature in file “TabList.yml” by set “Sorting” to “false”
-```
+```yml
   Sorting: true
   Sorting-Groups:
   - "owner"
