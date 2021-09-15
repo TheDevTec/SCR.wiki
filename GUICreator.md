@@ -5,7 +5,7 @@
 2. ***Placeholders from [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)***
 * 2.1 only for ``item name``, ``lore``, ``headUrl`` and ``material``
 ## Command structutre
-```
+```yml
 Commands:
   <name>:
     gui: <open_gui>
@@ -15,7 +15,7 @@ Commands:
 # Simple GUI
 ## Structure
 * ***[Old structure of GUI](https://github.com/TheDevTec/ServerControlReloaded/wiki/GUICreator/5a1b8a022a83ad3fd0e9c613b636d71847dadfcb)***
-```
+```yml
 GUI:
   <gui_name>:
     title: <title of GUI>
@@ -42,7 +42,7 @@ GUI:
 ```
 * <item_ids> - alphanumeric 
 ## Example
-```
+```yml
 GUI:
   test:
     title: "&eSome title here"
@@ -86,7 +86,7 @@ GUI:
 ```
 # Animated GUI
 ## Structure
-```
+```yml
 GUI:
   <gui_name>:
     size: <size of GUI - 9,18,27,36,45,54>
@@ -119,7 +119,7 @@ GUI:
         noMoney: [list of actions on click on item if you doesn't have enought money]
 ```
 ## Example
-```
+```yml
 GUI:
   animated:
     size: 54
@@ -184,7 +184,7 @@ GUI:
 ```
 # Gui with conditions
 ## Structure
-```
+```yml
 GUI:
   <gui_name>:
     size: <size of GUI - 9,18,27,36,45,54>
@@ -204,7 +204,7 @@ GUI:
       <item_id>:
         condition: <placeholder>
         conditions:
-          "< > != = === == !== XXX <value>" # "> 1 XXX < 10" 
+          "< > != = === == !== XXX <= >= <value>" # "> 1 XXX < 10" 
             name: <display name of item>
             type: <material type of item> # with item data (example "STONE:2")
             customModel: <model of item - 0 for none>
@@ -220,7 +220,7 @@ GUI:
             noMoney: [list of actions on click on item if you doesn't have enought money]
 ```
 ## Example
-```
+```yml
 GUI:
   test:
     title: "&eSome title here"
@@ -250,7 +250,7 @@ GUI:
             - "any msg &cBooo, vote for server! &4/Vote"
 ```
 # Other
-```
+```yml
 Commands:
  ...# Command structure
 
