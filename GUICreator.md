@@ -1,9 +1,9 @@
-# GUICreator supports:
+## ***You can create a GUI in GUIcreator.yml***
+## GUICreator supports
 1. **Colors** `("&<color>", "#HexColor", Rainbow color > "&u", Gradient -> "!#HexColor1TexT!#HexColor2")`
 * 1.1 `"#HexColor"` and `Gradient -> "!#HexColor1TexT!#HexColor2"` only for 1.16+
 2. ***Placeholders from [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)***
 * 2.1 only for ``item name``, ``lore``, ``headUrl`` and ``material``
-### You can create a GUI in GUIcreator.yml
 ## Command structutre
 ```
 Commands:
