@@ -1,4 +1,4 @@
-## GUICreator supports:
+# GUICreator supports:
 1. **Colors** `("&<color>", "#HexColor", Rainbow color > "&u", Gradient -> "!#HexColor1TexT!#HexColor2")`
 * 1.1 `"#HexColor"` and `Gradient -> "!#HexColor1TexT!#HexColor2"` only for 1.16+
 2. ***Placeholders from [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)***
