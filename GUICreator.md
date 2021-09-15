@@ -12,7 +12,8 @@ Commands:
     aliases: [list of aliases for command]
     permission: <permission for command - blank for no permission>
 ```
-## Structure of GUI
+# Simple GUI
+## Structure
 * ***[Old structure of GUI](https://github.com/TheDevTec/ServerControlReloaded/wiki/GUICreator/5a1b8a022a83ad3fd0e9c613b636d71847dadfcb)***
 ```
 GUI:
@@ -40,7 +41,7 @@ GUI:
         noMoney: [list of actions on click on item if you doesn't have enought money]
 ```
 * <item_ids> - alphanumeric 
-### Example GUI
+## Example
 ```
 GUI:
   test:
@@ -83,7 +84,8 @@ GUI:
         type: "RED_STAINED_GLASS_PANE"
         action: "any close"
 ```
-## Structure of Animated GUI
+# Animated GUI
+## Structure
 ```
 GUI:
   <gui_name>:
@@ -116,7 +118,7 @@ GUI:
         noPermission: [list of actions on click on item]
         noMoney: [list of actions on click on item if you doesn't have enought money]
 ```
-### Example of animated GUI
+## Example
 ```
 GUI:
   animated:
@@ -180,7 +182,74 @@ GUI:
         type: "RED_STAINED_GLASS_PANE"
         action: "any close"
 ```
-### Other
+# Gui with conditions
+## Structure
+```
+GUI:
+  <gui_name>:
+    size: <size of GUI - 9,18,27,36,45,54>
+    animations:
+      0: #0
+        title: "<text>"
+        layout:
+        - "<item_ids>"
+      <numbers>:
+        title: "<text>"
+        layout:
+        - "<item_ids>"
+    update: <amount of ticks> # for update placeholders (and raindow color)
+    perplayer: <true\false> # shows per player stats
+    animation: <amount of ticks> # to switch to next animation 
+    items:
+      <item_id>:
+        condition: <placeholder>
+        conditions:
+          "< > != = === == !== XXX <value>" # "> 1 XXX < 10" 
+            name: <display name of item>
+            type: <material type of item> # with item data (example "STONE:2")
+            customModel: <model of item - 0 for none>
+            headURL: <url of head> * type must be SKULL_ITEM or PLAYER_HEAD on 1.13+
+            takeMoney: <true/false>
+            cost: <cost of item - vault economy> * require "takeMoney" field
+            lore: [lore of item]
+            permission: "my.very.cool.perm"
+            # <any/left/right/shift_left/shift_right/middle> <cmd/msg/close/open> [cmd - player/console]<value>
+            # <any/left/right/shift_left/shift_right/middle> <wait> [long time]
+            action: [list of actions on click on item]
+            noPermission: [list of actions on click on item]
+            noMoney: [list of actions on click on item if you doesn't have enought money]
+```
+## Example
+```
+GUI:
+  test:
+    title: "&eSome title here"
+    size: 54
+    perplayer: true
+    layout:
+    - "XXXXXXXXX"
+    - "X       X"
+    - "X I   D X"
+    - "X       X"
+    - "X       X"
+    - "XXXXOXXXX"
+    items:
+      D:
+        condition: %votes%
+        conditions:
+          "> 200":
+            name: "&aYou are great voter!"
+            type: "GREEN_STAINED_GLASS_PANE"
+            action:
+            - "any msg &2Big thank to big voter!"
+          "< 200":
+            name: "&eAre you voter?"
+            lore: ["&cNo, you're not"]
+            type: "RED_STAINED_GLASS_PANE"
+            action:
+            - "any msg &cBooo, vote for server! &4/Vote"
+```
+# Other
 ```
 Commands:
  ...# Command structure
