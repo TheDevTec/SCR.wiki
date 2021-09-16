@@ -7,7 +7,14 @@ _As every Minecraft server must have a nicely set up chat, only on the chat will
 1. **Colors** `("&<color>", "#HexColor", Rainbow color > "&u", Gradient -> "!#HexColor1TexT!#HexColor2")`
 * 1.1  `"#HexColor"` and `Gradient -> "!#HexColor1TexT!#HexColor2"` only for 1.16+
 2. **And placeholders from [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)**
-## 
+## Disable / Enable Chat format
+* true - enabled
+* false - disabled
+```
+ChatFormat:
+  enabled: true
+```
+# 
 1. **Open** `config.yml`
 2. **Edit ChatFormat**
 * `<nickname>` - nick name of player
