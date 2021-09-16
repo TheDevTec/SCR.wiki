@@ -10,9 +10,13 @@ _As every Minecraft server must have a nicely set up chat, only on the chat will
 ## 
 1. **Open** `config.yml`
 2. **Edit ChatFormat**
+* `<nickname>` - nick name of player
+* `<group>` - permission group
+* `<world>` - world name
+## Global chat
 ```
 ChatFormat:
-  # Global Chat Format
+  # Global format
   global:
     options:
       enabled: true
@@ -20,7 +24,7 @@ ChatFormat:
     chat: "&f<%playername%&f&r> %message%"
     name: "%player%"
   user:
-   # Per player ChatFormat
+   # Golobal - per player
    <nickname>:
       options:
         enabled: true
@@ -28,15 +32,45 @@ ChatFormat:
       chat: "%playername% &8> &e%message%"
       name: "&cCustom&4Prefix &b%player%"
   group:
-    # Per group ChatFormat
+    # Golobal - per group format
     <group>:
       options:
         enabled: true
         json: false
       chat: "%playername% &8> &5%message%"
       name: "&dHelper &9%player%"
+```
+### example
+```
+ChatFormat:
+  # Global format
+  global:
+    options:
+      enabled: true
+      json: false
+    chat: "&f<%playername%&f&r> %message%"
+    name: "%player%"
+  user:
+   # Golobal - per player
+   herobrine:
+      options:
+        enabled: true
+        json: false
+      chat: "&d&k******* &8> &e%message%"
+      name: "&b%player%"
+  group:
+    # Golobal - per group format
+    lord:
+      options:
+        enabled: true
+        json: false
+      chat: "&2&lLORD %playername% &8--> &5%message%"
+      name: "&9%player%"
+```
+## Per world
+```
  world:
-  # Per world chatformat (global)
+  # Per world
   <world>:
     options:
       enabled: true
@@ -61,7 +95,7 @@ ChatFormat:
         chat: "%playername% &8> &3%message%"
         name: "&cAdmin &6%player%"
 ```
-### Example with json formatting
+### Example of json formatting
 ```
   global:
     options:
