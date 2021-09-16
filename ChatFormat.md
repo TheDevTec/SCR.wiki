@@ -13,7 +13,7 @@ _As every Minecraft server must have a nicely set up chat, only on the chat will
 * `<nickname>` - nick name of player
 * `<group>` - permission group
 * `<world>` - world name
-## Global chat
+## Global/Distance chat
 ```
 ChatFormat:
   # Global format
