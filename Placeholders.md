@@ -12,7 +12,9 @@
 |`%scr_playtime_<player>_<world>%`| Shows playtime of player in selected world
 |`%scr_playtime_<player_<world>_<GAMEMODE>%`| Shows playtime of player in selected world and gamemode 
 |`%scr_playtime_<player>_<GAMEMODE>%`| Shows playtime of player in selected gamemode 
-|`%scr_playtime_top_<position>%`| Shows player with bigger playtime and playtime of player
+|`%scr_playtimetop_<position>_name%`| Shows name of player from playtime top position
+|`%scr_playtimetop_<position>_time%`| Shows played time of player from playtime top position
+|`%scr_playtimetop_<position>_formatted_time%`| Shows formatted played time of player from playtime top position
 |%scr_money%| Shows balance of money
 |%scr_formatted_money| Shows formatted balance of money
 |%scr_balancetop_`<position>`_name%| Shows player name with selected position in baltip
@@ -82,5 +84,7 @@
 |`%playtime_<player>_<world>%`| shows playtime of player in selected world
 |`%playtime_<player_<world>_<GAMEMODE>%`| Shows playtime of player in selected world and gamemode 
 |`%playtime_<player>_<GAMEMODE>%`| Shows playtime of player in selected gamemode 
-|`%playtime_top_<position>%`| Shows player with bigger playtime and playtime of player
+|`%playtimetop_<position>_name%`| Shows name of player from playtime top position
+|`%playtimetop_<position>_time%`| Shows played time of player from playtime top position
+|`%playtimetop_<position>_formatted_time%`| Shows formatted played time of player from playtime top position
 * You can use PAPI version of placeholders
