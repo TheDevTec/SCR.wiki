@@ -1,4 +1,6 @@
-## ***You can create a GUI in GUIcreator.yml***
+## How create gui file
+1. *go to /plugins/ServerControlReloaded/Guis*
+2. *create and edit yml file*
 ## GUICreator supports
 1. **Colors** `("&<color>", "#HexColor", (Rainbow color) "&u", (Gradient) "!#HexColor1TexT!#HexColor2")`
 * 1.1 `"#HexColor"` and `Gradient -> "!#HexColor1TexT!#HexColor2"` only for 1.16+
