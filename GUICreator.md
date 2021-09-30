@@ -50,28 +50,28 @@ items:
     display:
       name: <display name of item> 
       material: "<item_id>"
-      customModel: <model of item - 0 for none>
-      head: (hdb:id, https:/URL.png, playerName, VALUES...)
+#      customModel: <model of item - 0 for none>
+#      head: (hdb:id, https:/URL.png, playerName, VALUES...)
       amount: <number> or "<number>"
-      durability: <number> or "<number>"
-      enchants:
-      - "<enchant>"
-      itemflags:
-      - "<item flag>" # "HIDE_ENCHANTS" and etc
-      lore:
-      - "<some text>"
+#      durability: <number> or "<number>"
+#      enchants:
+#      - "<enchant>"
+#      itemflags:
+#      - "<item flag>" # "HIDE_ENCHANTS" and etc
+#      lore:
+#      - "<some text>"
 
       # if material is WRITTEN_BOOK
-      book:
-        author: <text>
+#      book:
+#        author: <text>
         # ORIGINAL, TATTERED, COPY_OF_COPY, COPY_OF_ORIGINAL
-        generation: ORIGINAL
-        lines:
-        - "<some text>"
+#        generation: ORIGINAL
+#        lines:
+#        - "<some text>"
 
       # if material is POTION
-      potionEffects:
-      - "<effect>"
+#      potionEffects:
+#      - "<effect>"
    actions: 
      default: # default action list
      - "<click type> <action>"
