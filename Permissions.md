@@ -177,6 +177,7 @@
 | Permission | Description |
 | --- | --- |
 |scr.other.joinfullserver|  Allows you to use join full server
+|scr.other.bypass.maintenance| Allows to use join server during maintenance
 |scr.other.keepinv| Keep inventory after death
 |scr.other.keepexp| Keep experiences after death
 |scr.other.disalloweditemsbypass| Bypass for Disallowed items
